@@ -1,4 +1,4 @@
-# warden-agent
+# <img src="icon.png" width="32" height="32" alt=""> warden-agent
 
 Releases of `warden-agent`, the machine agent of Warden, an app for running Minecraft servers. It reports the
 machine (CPU, memory, disks, network, processes), posts alerts to Discord around the clock and runs the game servers
